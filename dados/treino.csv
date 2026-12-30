@@ -1,0 +1,121 @@
+texto,assunto,urgencia,sentimento
+"meu pedido era pra ter chegado semana passada e até agora nada, preciso dele hoje",entrega,alta,negativo
+a encomenda está atrasada faz dez dias e ninguém me responde,entrega,alta,negativo
+"o rastreio não atualiza e eu viajo amanhã, preciso do produto urgente",entrega,alta,negativo
+"recebi a caixa aberta e faltando itens, resolvam isso agora",entrega,alta,negativo
+entregaram no endereço errado e o presente é pra hoje à noite,entrega,alta,negativo
+"o entregador disse que entregou mas eu não recebi nada, cadê meu pedido",entrega,alta,negativo
+consigo receber ainda hoje? é para um evento à noite,entrega,alta,neutro
+"preciso mudar o endereço de entrega agora, o caminhão já saiu",entrega,alta,neutro
+qual o prazo de entrega para o interior,entrega,normal,neutro
+onde eu vejo o código de rastreio do pedido,entrega,normal,neutro
+vocês entregam aos sábados,entrega,normal,neutro
+dá para retirar o pedido na loja,entrega,normal,neutro
+o frete é grátis a partir de qual valor,entrega,normal,neutro
+quero trocar o endereço da próxima entrega,entrega,normal,neutro
+meu pedido já foi enviado?,entrega,normal,neutro
+a transportadora entrega em condomínio,entrega,normal,neutro
+"a embalagem chegou bem amassada, fiquei chateado",entrega,normal,negativo
+"demorou mais do que o combinado para entregar, esperava melhor",entrega,normal,negativo
+"a entrega veio com um item trocado, que decepção",entrega,normal,negativo
+o frete está muito caro para um produto tão pequeno,entrega,normal,negativo
+"chegou antes do prazo, adorei",entrega,normal,positivo
+"entrega rápida e bem embalada, parabéns",entrega,normal,positivo
+"o entregador foi muito educado, obrigado",entrega,normal,positivo
+"recebi tudo certinho hoje, muito bom",entrega,normal,positivo
+"cobraram duas vezes no meu cartão, quero meu dinheiro de volta agora",pagamento,alta,negativo
+"fui cobrado por uma compra que não fiz, bloqueiem isso já",pagamento,alta,negativo
+"paguei o pix faz horas e o pedido continua pendente, que absurdo",pagamento,alta,negativo
+o valor da fatura veio errado e vence hoje,pagamento,alta,negativo
+o estorno não caiu até hoje e eu preciso desse dinheiro,pagamento,alta,negativo
+"tem uma cobrança estranha na minha conta, estou desesperado",pagamento,alta,negativo
+"meu boleto vence hoje e não consigo abrir, podem mandar outro",pagamento,alta,neutro
+preciso da nota fiscal ainda hoje para o reembolso da empresa,pagamento,alta,neutro
+quais formas de pagamento vocês aceitam,pagamento,normal,neutro
+dá para parcelar em quantas vezes,pagamento,normal,neutro
+como peço a segunda via do boleto,pagamento,normal,neutro
+posso trocar o cartão cadastrado,pagamento,normal,neutro
+vocês emitem nota fiscal com cnpj,pagamento,normal,neutro
+quanto tempo demora para o estorno aparecer na fatura,pagamento,normal,neutro
+aceita pix,pagamento,normal,neutro
+o desconto à vista vale no boleto,pagamento,normal,neutro
+os juros do parcelamento são altos demais,pagamento,normal,negativo
+"o cupom de desconto não funcionou na hora de pagar, fiquei frustrado",pagamento,normal,negativo
+achei ruim não aceitarem meu cartão,pagamento,normal,negativo
+"a cobrança veio um pouco acima do anunciado, não gostei",pagamento,normal,negativo
+"o reembolso caiu rapidinho, obrigado",pagamento,normal,positivo
+"paguei no pix e aprovou na hora, excelente",pagamento,normal,positivo
+adorei poder parcelar sem juros,pagamento,normal,positivo
+"resolveram minha cobrança com muita atenção, obrigada",pagamento,normal,positivo
+"quero cancelar agora, já pedi três vezes e continuam me cobrando",cancelamento,alta,negativo
+"cancelem minha assinatura imediatamente, cansei",cancelamento,alta,negativo
+"pedi o cancelamento mês passado e veio outra cobrança, vou ao procon",cancelamento,alta,negativo
+"não quero mais o serviço, encerrem hoje mesmo, péssimo atendimento",cancelamento,alta,negativo
+"ninguém cancela meu plano, isso é um desrespeito",cancelamento,alta,negativo
+"comprei errado e preciso cancelar antes que enviem, rápido",cancelamento,alta,negativo
+"preciso cancelar o pedido que fiz agora há pouco, antes do envio",cancelamento,alta,neutro
+"a renovação é amanhã, cancelem hoje por favor",cancelamento,alta,neutro
+como faço para cancelar minha assinatura,cancelamento,normal,neutro
+existe multa por cancelamento,cancelamento,normal,neutro
+qual o prazo para desistir da compra,cancelamento,normal,neutro
+quero encerrar minha conta no fim do mês,cancelamento,normal,neutro
+posso pausar o plano em vez de cancelar,cancelamento,normal,neutro
+"se eu cancelar, continuo usando até quando",cancelamento,normal,neutro
+quero desistir de um dos itens do pedido,cancelamento,normal,neutro
+onde fica a opção de encerrar o contrato,cancelamento,normal,neutro
+vou cancelar porque o plano não vale o preço,cancelamento,normal,negativo
+estou decepcionado e pensando em encerrar a assinatura,cancelamento,normal,negativo
+é muito complicado achar onde cancela,cancelamento,normal,negativo
+"quero sair do plano, não atendeu o que eu esperava",cancelamento,normal,negativo
+"cancelei sem burocracia, obrigado pela ajuda",cancelamento,normal,positivo
+"gostei do serviço, mas vou encerrar porque vou mudar de cidade, obrigado",cancelamento,normal,positivo
+"foi ótimo o tempo que usei, quero só encerrar o plano",cancelamento,normal,positivo
+o atendente cancelou rapidinho e foi muito gentil,cancelamento,normal,positivo
+"o sistema caiu e minha equipe inteira está parada, socorro",suporte técnico,alta,negativo
+não consigo entrar na minha conta e preciso trabalhar agora,suporte técnico,alta,negativo
+"o aplicativo trava toda hora, perdi tudo o que fiz",suporte técnico,alta,negativo
+"invadiram minha conta e mudaram a senha, me ajudem",suporte técnico,alta,negativo
+está dando erro na hora de finalizar e a promoção acaba hoje,suporte técnico,alta,negativo
+"desde cedo fora do ar, que vergonha",suporte técnico,alta,negativo
+o código de verificação não chega e tenho reunião em dez minutos,suporte técnico,alta,neutro
+preciso recuperar meu acesso ainda hoje,suporte técnico,alta,neutro
+como redefino minha senha,suporte técnico,normal,neutro
+o aplicativo funciona no tablet,suporte técnico,normal,neutro
+como atualizo para a versão nova,suporte técnico,normal,neutro
+onde altero o e-mail do meu login,suporte técnico,normal,neutro
+"aparece uma mensagem de erro ao abrir o relatório, o que significa",suporte técnico,normal,neutro
+como instalo no computador,suporte técnico,normal,neutro
+dá para usar em dois celulares ao mesmo tempo,suporte técnico,normal,neutro
+como ativo as notificações do aplicativo,suporte técnico,normal,neutro
+o aplicativo ficou lento depois da atualização,suporte técnico,normal,negativo
+"a tela nova é confusa, não encontro nada",suporte técnico,normal,negativo
+"o botão de salvar falha às vezes, bem chato",suporte técnico,normal,negativo
+"o login pede senha toda vez, isso cansa",suporte técnico,normal,negativo
+"a atualização ficou ótima, muito mais rápido",suporte técnico,normal,positivo
+"o suporte resolveu o erro em minutos, parabéns",suporte técnico,normal,positivo
+"consegui entrar na conta, obrigado pela ajuda",suporte técnico,normal,positivo
+"o aplicativo é muito fácil de usar, adorei",suporte técnico,normal,positivo
+"já perguntei duas vezes sobre o produto e ninguém responde, preciso decidir hoje",informação,alta,negativo
+"a loja estava fechada no horário informado, perdi a viagem, que descaso",informação,alta,negativo
+vocês fecham que horas hoje? estou a caminho,informação,alta,neutro
+preciso saber ainda hoje se tem no estoque,informação,alta,neutro
+a promoção termina hoje? quero comprar agora,informação,alta,neutro
+a informação do site está errada e eu preciso de uma resposta já,informação,alta,negativo
+qual o horário de funcionamento,informação,normal,neutro
+esse produto tem garantia de quanto tempo,informação,normal,neutro
+tem esse modelo na cor preta,informação,normal,neutro
+qual a diferença entre o plano básico e o completo,informação,normal,neutro
+vocês têm loja física,informação,normal,neutro
+quando volta ao estoque,informação,normal,neutro
+qual o tamanho desse produto,informação,normal,neutro
+vocês atendem empresas,informação,normal,neutro
+queria saber mais sobre o programa de pontos,informação,normal,neutro
+"oi, bom dia, gostaria de uma informação",informação,normal,neutro
+"a descrição do produto é muito vaga, não ajuda",informação,normal,negativo
+"faltam fotos no site, fica difícil escolher",informação,normal,negativo
+que pena que não tem o meu tamanho,informação,normal,negativo
+o site não explica direito os planos,informação,normal,negativo
+"a loja é linda, adorei conhecer",informação,normal,positivo
+"obrigado pelas informações, me ajudou muito",informação,normal,positivo
+"atendimento excelente, tirou todas as minhas dúvidas",informação,normal,positivo
+"amei a nova coleção, parabéns",informação,normal,positivo

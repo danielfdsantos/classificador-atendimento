@@ -1,0 +1,41 @@
+texto,assunto,urgencia,sentimento
+"gente, cadê minha compra? prometeram pra ontem e a festa é hoje",entrega,alta,negativo
+"sumiram com o meu pacote, exijo uma solução imediata",entrega,alta,negativo
+o motoboy está vindo? preciso sair em meia hora,entrega,alta,neutro
+em quantos dias chega em Manaus,entrega,normal,neutro
+posso agendar a data da entrega,entrega,normal,neutro
+"a caixa veio toda molhada, uma pena",entrega,normal,negativo
+"o pacote demorou bastante, não curti",entrega,normal,negativo
+"chegou super rápido, nota dez",entrega,normal,positivo
+"debitaram um valor que eu não reconheço, resolvam já",pagamento,alta,negativo
+"o pix saiu da minha conta e vocês dizem que não receberam, preciso disso hoje",pagamento,alta,negativo
+"a fatura vence daqui a pouco, me mandem o código de barras",pagamento,alta,neutro
+consigo dividir no cartão de débito,pagamento,normal,neutro
+como coloco o cpf na nota,pagamento,normal,neutro
+a taxa cobrada é abusiva,pagamento,normal,negativo
+"meu cupom foi recusado, que chato",pagamento,normal,negativo
+"devolveram meu dinheiro no mesmo dia, sensacional",pagamento,normal,positivo
+"parem de me cobrar, eu já saí desse plano faz tempo",cancelamento,alta,negativo
+"quero encerrar isso hoje, não aguento mais vocês",cancelamento,alta,negativo
+"fiz um pedido por engano agora, dá tempo de cancelar",cancelamento,alta,neutro
+preciso avisar com antecedência para sair do plano,cancelamento,normal,neutro
+como desfaço a compra,cancelamento,normal,neutro
+"não vou renovar, o serviço piorou muito",cancelamento,normal,negativo
+achei o processo de cancelamento cheio de etapas,cancelamento,normal,negativo
+"encerrei minha conta numa boa, valeu pelo atendimento",cancelamento,normal,positivo
+nada funciona aqui e estou com cliente esperando,suporte técnico,alta,negativo
+"perdi o acesso e tem prazo pra entregar hoje, me ajuda",suporte técnico,alta,negativo
+a senha expirou e preciso entrar no sistema agora,suporte técnico,alta,neutro
+qual versão do windows é compatível,suporte técnico,normal,neutro
+como troco a foto do meu perfil no app,suporte técnico,normal,neutro
+desde que atualizei a bateria acaba rápido,suporte técnico,normal,negativo
+esse app vive fechando sozinho,suporte técnico,normal,negativo
+"depois da correção ficou perfeito, obrigado",suporte técnico,normal,positivo
+"liguei cinco vezes e ninguém me diz se tem o produto, preciso pra hoje",informação,alta,negativo
+ainda dá tempo de chegar na loja antes de fechar,informação,alta,neutro
+o material é de couro ou sintético,informação,normal,neutro
+tem estacionamento no local,informação,normal,neutro
+vocês fazem orçamento para revenda,informação,normal,neutro
+não entendi nada do que está escrito na página do produto,informação,normal,negativo
+esperava mais opções de cores,informação,normal,negativo
+"vocês são demais, ótimo atendimento",informação,normal,positivo
